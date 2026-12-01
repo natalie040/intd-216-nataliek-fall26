@@ -1,0 +1,112 @@
+.sorts-mill-goudy-regular {
+  font-family: "Sorts Mill Goudy", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sorts-mill-goudy-regular-italic {
+  font-family: "Sorts Mill Goudy", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+header, nav, main, footer {
+    max-width: 720px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+header {
+    padding-top: 80px;
+    padding-bottom: 48px;
+}
+
+header img {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto 56px auto;
+    box-shadow: 0 30px 40px #AB6539; /*right, down, blur*/
+}
+
+h1 {
+    font-family: "Sorts Mill Goudy", 'Times New Roman', Times, serif;
+    font-size: 52px;
+    line-height: 60px;
+    margin: 0 0 8px 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 60px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #AB6539;
+    text-decoration: none;
+}
+
+/**/
+
+body {
+    background: #F0E0C6;
+    color: #441F05;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+section {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 16px;
+}
+
+h2 {
+    font-family: "Sorts Mill Goudy", 'Times New Roman', Times, serif;
+    font-size: 40px;
+    line-height: 48px;
+    margin: 0 0 16px 0;
+}
+
+p {
+    margin: 0 0 16px 0;
+}
+
+
+figure {
+    float: right;   
+    margin: 0 0 32px 40px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    max-width: 295px;
+    height: auto;
+    box-shadow: 0 25px 35px #AB6539; /*right, down, blur*/
+}
+
+figcaption {
+    font-size: 14px;
+    line-height: 20px; 
+    margin: 0 0 4px 0;
+}
+
+footer {
+    margin-top: 48px;
+    font-size: 14px;
+    line-height: 20px;
+    list-style: none;
+    padding-bottom: 64px;
+}

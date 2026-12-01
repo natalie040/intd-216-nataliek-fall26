@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attachable Motorized Wheel for Wheelbarrow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/hero.gif" alt="Photo of wheelbarrow taken from the side, showcasing the motor attachment on the back." width="1000" height="600"> <!--images/[file name] | alt: description-->
+        <h1>Attachable Motorized Wheel for Wheelbarrow</h1>
+        <p>A tool to help move heavy loads with any wheelbarrow you already have.</p>
+        <nav>
+            <ul> <!--unordered-->
+                <li><a href="#what">What It Is</a></li> <!--# indicates an id-->
+                <li><a href="#who">Who It's For</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#remix">The Remix</a></li>
+                <li><a href="#making">How It Was Made</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="what">
+            <h2>What It Is</h2>
+            <p>The attachable motorized wheel is a device designed for use alongside a wheelbarrow. The main components are a small wheel, a geared DC motor, a button switch, and attachment arms. While the switch is held down by a user, the motor runs. This motor is connected to the wheel's axle, so when it is powered, the wheel spins automatically. The attachment arms are to be connected to the bottom of the wheelbarrow. When attached and running, the device will help push the wheelbarrow forward.</p> <!--80-120 wc. what it does-->
+        </section>
+
+        <section id="who">
+            <h2>Who It's For</h2>
+            <p>The device was designed with farmers in mind, specifically those who work in rural areas with limited access to technology or electronics. In their daily work life, a farmer may have to move heavy loads with their wheelbarrow, such as harvested crops, soil, and gardening tools. They have other strenuous duties during the day that take energy as well. This may make it harder for them to push the wheelbarrow as the day progresses.</p> 
+            <p>The persona we created specifically for this project has an additional trait we designed for, which is that they are elderly. They are not as strong as they were before. To keep working they have to take longer and longer breaks throughout the day, which can be frustrating when things are particularly busy around the farm.</p>
+            <p>With the device, farmers can push their heavy wheelbarrows with ease. With the press of a button, the motor will spin the wheel and automatically help push the wheelbarrow forward. This way, the farmer does not have to use nearly as much strength to move things around. The device also runs on a replaceable battery, so there is no need to charge the device on the already limited electricity.</p> <!--150-250 wc. about user / persona, device use-->
+        </section>
+
+        <section id="how">
+            <h2>How It Works</h2>
+            <figure>
+                <figcaption>Photo of the attachment's circuit.</figcaption> <!--circuit?-->
+                <img src="images/circuitfigure.gif" alt="Photo of the attachment's circuit, showing the breadboard wiring, DC motor, 9V battery, and Arduino Uno." width="295" height="425">
+            </figure>
+            <p>A 9V battery is required to sufficiently power the device.</p>
+            <p>Input is taken from the button switch. When the switch is pressed down by the user, it allows electricity to flow through the device's breadboard. Before reaching the motor, the electricity first passes through an LED and lights it up, the device's first output. This LED lets the user know there is power. Once power reaches the motor, it will run. This creates the second output, automatic spinning of the wheel. The motor used is a geared DC motor with a lower RPM than a standard DC motor, which reduces the speed to something you would expect a wheelbarrow to go at (rather than a toy car).</p>
+            <p>The reason the switch must be held down instead of made to alternate on / off with a press is to allow for more precise control of the device. It is also to account for user error. With the current model, if the user accidentally bumps the switch, the device will not suddenly start pushing the wheelbarrow away unattended. If something is dropped on it, the motor will immediately stop once the object is lifted off. Imagine that the object is heavy and requires both hands. With an alternating on / off mode, the user would have to quickly drop the object, catch up to the wheelbarrow, and press the switch again to stop it.</p> <!--120-200 wc. how it works, user action, input and output-->
+        </section>
+
+        <section id="remix">
+            <h2>The Remix</h2>
+            <p>The two Arduino projects that are remixed in this device are Project 9: the motorized pinwheel, and Project 1: the basic LED circuit. The device's circuit and code have the same framework as Project 9, with elements from Project 1 being added on top.</p>
+            <p>The LED is slotted in between Project 9's button switch and resistor. This is the LED that indicates whether power is flowing. The circuit after that is used in Project 9. Of course, the paper pinwheel has been switched out for an actual wheel in this device. The DC motor has also been switched out for an alternate geared kind.</p> <!--100-150 wc. arduino projects, how they are implemented-->
+        </section>
+
+        <section id="making">
+            <h2>How It Was Made</h2>
+            <figure>
+                <figcaption>Plywood sheet being laser cut.</figcaption>
+                <img src="images/lasercutfigure.gif" alt="Photo of a plywood sheet inside a laser cutter being cut into pieces for assembly into the wheelbarrow and attachment." width="295" height="425">
+            </figure>
+            <p>When the idea for the attachable motorized wheel was first conceived, we thought it would be fairly simple to build. Once we started sketching, it quickly became clear that this was not simple at all. There are so many moving parts to be planned out. The wheelbarrow isn't even part of the device, and yet we had to figure out the construction of the wheels thoroughly so the device could demonstrate its purpose properly.</p>
+            <p>First, we made a cardboard mockup, which came with its own challenges. Parts were too roughly cut to move well. Our sketch was not fully fleshed out, so there were pieces we had to readjust. Finally, the DC motor in the Arduino kit spins too fast for our needs, so we had to get a geared DC motor. Still, it was a valid proof of concept and we felt confident enough to continue with the final prototype without polishing the mockup fully.</p>
+            <p>The cardboard mockup was very helpful in creating the Illustrator file. We knew how every part connected, and I could reference that for the final product. Next we got the wood laser cut and started with assembly. A particularly tricky step was drilling into the wheel axle to attach the motor arm. It ended up a little crooked, but the device works fine.</p>
+            <p>I learned how important it is to have all your pieces in order before you start finalizing. Otherwise, be prepared to adjust things on the fly. Not having the exact size of components can start a chain of consequences. On our final prototype, the motor is nearly as tall as the wheel and risks scraping against the floor. Another thing that could be improved is the button switch placement. If we were to remake it, we would move it to the wheelbarrow handle for easier control.</p> <!--200-300 wc. making process, brainstorm, sketches, trial and error, what was learned about form and size, reflection-->
+
+            <figure>
+                <img src="" alt="">
+                <figcaption></figcaption> <!--process images-->
+            </figure>
+        </section>
+     </main>
+     <footer>
+        <p>Page by Natalie Kwok. Device made in collaboration with Jenny Liu.</p>
+        <p>INTD-216, Emily Carr University of Art + Design, 2026.</p>
+        <p>Hand-coded in HTML and CSS.</p>
+        <li><a href="https://github.com/">Source on GitHub</a></li>
+     </footer>
+</body>
+</html>
